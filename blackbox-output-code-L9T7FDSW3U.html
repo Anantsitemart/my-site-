@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Flake Mint Cigarettes - Premium Smoking Experience</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d1b69 50%, #0f3460 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(255, 215, 0, 0.3);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ffd700;
+            text-shadow: 0 0 10px #ffd700;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><radialGradient id="smoke" cx="50%" cy="50%"><stop offset="0%" stop-color="%23ffd700" stop-opacity="0.1"/><stop offset="100%" stop-color="%23000000" stop-opacity="0"/></radialGradient></defs><circle cx="20" cy="20" r="15" fill="url(%23smoke)"><animate attributeName="cy" values="20;80;20" dur="10s" repeatCount="indefinite"/></circle><circle cx="80" cy="80" r="12" fill="url(%23smoke)"><animate attributeName="cy" values="80;20;80" dur="12s" repeatCount="indefinite"/></circle></svg>');
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 20px #ffd700;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 20px #ffd700, 0 0 30px #ffd700; }
+            to { text-shadow: 0 0 30px #ffd700, 0 0 40px #ffd700; }
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #ffd700, #ffed4e);
+            color: #1a1a1a;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.6);
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .features {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin: 2rem 0;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 3rem;
+            color: #ffd700;
+            margin-bottom: 3rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .feature:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature i {
+            font-size: 3rem;
+            color: #ffd700;
+            margin-bottom: 1rem;
+        }
+
+        .product-showcase {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 3rem 0;
+        }
+
+        .product-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(0,0,0,0.3));
+            border-radius: 20px;
+            padding: 2rem;
+            width: 300px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .product-card img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #ffd700, #ffed4e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            margin: 0 auto 1rem;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 5rem;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        .warning {
+            background: rgba(220, 20, 60, 0.1);
+            border: 1px solid #dc143c;
+            border-radius: 10px;
+            padding: 1rem;
+            margin: 2rem 0;
+            color: #dc143c;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🥇 Gold Flake Mint</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Gold Flake Mint</h1>
+            <p>The Ultimate Refreshing Smoke Experience</p>
+            <a href="#products" class="cta-button">Discover Now</a>
+            <div class="warning" style="margin-top: 2rem; font-size: 0.9rem;">
+                ⚠️ WARNING: Smoking is harmful to health. For adults 21+ only.
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Why Choose Gold Flake Mint?</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <div>🌿</div>
+                <h3>Mint Freshness</h3>
+                <p>Perfectly balanced mint flavor that refreshes with every puff.</p>
+            </div>
+            <div class="feature">
+                <div>🥇</div>
+                <h3>Premium Gold Quality</h3>
+                <p>Finest golden tobacco blend for smooth, rich taste.</p>
+            </div>
+            <div class="feature">
+                <div>⚡</div>
+                <h3>Long Lasting</h3>
+                <p>Each cigarette delivers consistent flavor from start to finish.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2 style="text-align: center; font-size: 3rem; color: #ffd700; margin-bottom: 3rem;">Our Products</h2>
+        <div class="product-showcase">
+            <div class="product-card">
+                <div class="product-image">🚬</div>
+                <h3>Gold Flake Mint Kings</h3>
+                <p>King size cigarettes with intense mint flavor</p>
+                <div style="font-size: 1.5rem; color: #ffd700; margin-top: 1rem;">₹250 / pack</div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🚬</div>
+                <h3>Gold Flake Mint Slims</h3>
+                <p>Slim design for elegant smoking experience</p>
+                <div style="font-size: 1.5rem; color: #ffd700; margin-top: 1rem;">₹240 / pack</div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🚬</div>
+                <h3>Gold Flake Mint Lights</h3>
+                <p>Lighter version with smooth mint taste</p>
+                <div style="font-size: 1.5rem; color: #ffd700; margin-top: 1rem;">₹230 / pack</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="background: rgba(0,0,0,0.5); color: white;">
+        <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 2rem; color: #ffd700;">About Gold Flake</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 1.2rem;">
+            Gold Flake Mint represents the pinnacle of cigarette craftsmanship. 
+            Combining premium golden tobacco with invigorating mint, we deliver 
+            an unmatched smoking experience that refreshes and satisfies.
+        </p>
+        <div class="warning" style="margin-top: 2rem;">
+            This is a fictional promotional website. Smoking causes serious health risks including cancer, heart disease, and lung damage. 
+            Consume responsibly and be aware of local tobacco regulations.
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Gold Flake Mint. All rights reserved. | <strong>18+</strong> | Fictional promotional site</p>
+        <p style="font-size: 0.9rem; margin-top: 1rem; color: #dc143c;">
+            ⚠️ Smoking Kills - Quit Smoking
+        </p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(0, 0, 0, 0.95)';
+            } else {
+                header.style.background = 'rgba(0, 0, 0, 0.9)';
+            }
+        });
+    </script>
+</body>
+</html>
